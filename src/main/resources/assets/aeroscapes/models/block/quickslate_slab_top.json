@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "aeroscapes:block/quickslate",
-    "side": "aeroscapes:block/quickslate",
-    "top": "aeroscapes:block/quickslate"
-  }
-}

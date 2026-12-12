@@ -1,9 +1,21 @@
-# aeroscapes
+# Skyland
 
-## Setup
+Mod NeoForge pour Minecraft 1.21.1 qui remplace la génération de l'Overworld par des îles flottantes sur une grille seedée, dans un ciel vide. Une biome vanilla par île, minerais placés relativement aux îles.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+> En développement — voir `SKYLAND-PLAN.md` pour la spécification.
 
-## License
+## Prérequis
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+- JDK 21 (64 bits).
+
+## Build
+
+```powershell
+.\gradlew.bat build
+```
+
+Le jar est généré dans `build/libs/skyland-<version>.jar`.
+
+## Licence
+
+CC0-1.0 (voir `LICENSE`).

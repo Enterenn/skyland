@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/outer_stairs",
-  "textures": {
-    "bottom": "aeroscapes:block/quickslate",
-    "side": "aeroscapes:block/quickslate",
-    "top": "aeroscapes:block/quickslate"
-  }
-}
